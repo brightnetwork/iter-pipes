@@ -16,7 +16,7 @@ python = ">=3.10,<3.14"
 [tool.poetry.group.dev.dependencies]
 ruff = "^0.3.3"
 mypy = "^1.9.0"
-pytest = "^8.1.1"
+pytest = ">=8.1.1,<10.0.0"
 pyright = "^1.1.355"
 pytest-cov = "^4.1.0"
 
