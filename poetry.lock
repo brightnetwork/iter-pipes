@@ -294,22 +294,24 @@ windows-terminal = ["colorama (>=0.4.6)"]
 
 [[package]]
 name = "pyright"
-version = "1.1.358"
+version = "1.1.414"
 description = "Command line wrapper for pyright"
 optional = false
 python-versions = ">=3.7"
 groups = ["dev"]
 files = [
-    {file = "pyright-1.1.358-py3-none-any.whl", hash = "sha256:0995b6a95eb11bd26f093cd5dee3d5e7258441b1b94d4a171b5dc5b79a1d4f4e"},
-    {file = "pyright-1.1.358.tar.gz", hash = "sha256:185524a8d52f6f14bbd3b290b92ad905f25b964dddc9e7148aad760bd35c9f60"},
+    {file = "pyright-1.1.414-py3-none-any.whl", hash = "sha256:2a6b4b3298c9eec174c5ed83bd338de6eee82df2992f3e1930e6199d381be36f"},
+    {file = "pyright-1.1.414.tar.gz", hash = "sha256:523c0a97c60da6333234955c277730c9cf4f5bd6d5399e7b7d2b0fc5d3599524"},
 ]
 
 [package.dependencies]
 nodeenv = ">=1.6.0"
+typing-extensions = ">=4.1"
 
 [package.extras]
-all = ["twine (>=3.4.1)"]
+all = ["nodejs-wheel-binaries", "twine (>=3.4.1)"]
 dev = ["twine (>=3.4.1)"]
+nodejs = ["nodejs-wheel-binaries"]
 
 [[package]]
 name = "pytest"
@@ -357,29 +359,30 @@ testing = ["process-tests", "pytest-xdist", "virtualenv"]
 
 [[package]]
 name = "ruff"
-version = "0.3.7"
+version = "0.17.8"
 description = "An extremely fast Python linter and code formatter, written in Rust."
 optional = false
 python-versions = ">=3.7"
 groups = ["dev"]
 files = [
-    {file = "ruff-0.3.7-py3-none-macosx_10_12_x86_64.macosx_11_0_arm64.macosx_10_12_universal2.whl", hash = "sha256:0e8377cccb2f07abd25e84fc5b2cbe48eeb0fea9f1719cad7caedb061d70e5ce"},
-    {file = "ruff-0.3.7-py3-none-macosx_10_12_x86_64.whl", hash = "sha256:15a4d1cc1e64e556fa0d67bfd388fed416b7f3b26d5d1c3e7d192c897e39ba4b"},
-    {file = "ruff-0.3.7-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:d28bdf3d7dc71dd46929fafeec98ba89b7c3550c3f0978e36389b5631b793663"},
-    {file = "ruff-0.3.7-py3-none-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:379b67d4f49774ba679593b232dcd90d9e10f04d96e3c8ce4a28037ae473f7bb"},
-    {file = "ruff-0.3.7-py3-none-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:c060aea8ad5ef21cdfbbe05475ab5104ce7827b639a78dd55383a6e9895b7c51"},
-    {file = "ruff-0.3.7-py3-none-manylinux_2_17_ppc64.manylinux2014_ppc64.whl", hash = "sha256:ebf8f615dde968272d70502c083ebf963b6781aacd3079081e03b32adfe4d58a"},
-    {file = "ruff-0.3.7-py3-none-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl", hash = "sha256:d48098bd8f5c38897b03604f5428901b65e3c97d40b3952e38637b5404b739a2"},
-    {file = "ruff-0.3.7-py3-none-manylinux_2_17_s390x.manylinux2014_s390x.whl", hash = "sha256:da8a4fda219bf9024692b1bc68c9cff4b80507879ada8769dc7e985755d662ea"},
-    {file = "ruff-0.3.7-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:6c44e0149f1d8b48c4d5c33d88c677a4aa22fd09b1683d6a7ff55b816b5d074f"},
-    {file = "ruff-0.3.7-py3-none-musllinux_1_2_aarch64.whl", hash = "sha256:3050ec0af72b709a62ecc2aca941b9cd479a7bf2b36cc4562f0033d688e44fa1"},
-    {file = "ruff-0.3.7-py3-none-musllinux_1_2_armv7l.whl", hash = "sha256:a29cc38e4c1ab00da18a3f6777f8b50099d73326981bb7d182e54a9a21bb4ff7"},
-    {file = "ruff-0.3.7-py3-none-musllinux_1_2_i686.whl", hash = "sha256:5b15cc59c19edca917f51b1956637db47e200b0fc5e6e1878233d3a938384b0b"},
-    {file = "ruff-0.3.7-py3-none-musllinux_1_2_x86_64.whl", hash = "sha256:e491045781b1e38b72c91247cf4634f040f8d0cb3e6d3d64d38dcf43616650b4"},
-    {file = "ruff-0.3.7-py3-none-win32.whl", hash = "sha256:bc931de87593d64fad3a22e201e55ad76271f1d5bfc44e1a1887edd0903c7d9f"},
-    {file = "ruff-0.3.7-py3-none-win_amd64.whl", hash = "sha256:5ef0e501e1e39f35e03c2acb1d1238c595b8bb36cf7a170e7c1df1b73da00e74"},
-    {file = "ruff-0.3.7-py3-none-win_arm64.whl", hash = "sha256:789e144f6dc7019d1f92a812891c645274ed08af6037d11fc65fcbc183b7d59f"},
-    {file = "ruff-0.3.7.tar.gz", hash = "sha256:d5c1aebee5162c2226784800ae031f660c350e7a3402c4d1f8ea4e97e232e3ba"},
+    {file = "ruff-0.17.8-py3-none-linux_armv6l.whl", hash = "sha256:94fd372d8e90cb23893354cc2225efcc36620659b7ecbb3c993d16c1ef1c0dae"},
+    {file = "ruff-0.17.8-py3-none-macosx_10_12_x86_64.whl", hash = "sha256:2d0b10cb54b8b27767f1d1e4380be7073e35782706b8558b647f06d81769182b"},
+    {file = "ruff-0.17.8-py3-none-macosx_11_0_arm64.whl", hash = "sha256:c868910abb6414d441e2fd2107c26ab535f54989c9801db3779b15a4a35f92df"},
+    {file = "ruff-0.17.8-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:587f1062e2ad0edcee1531ec91658b4fc2380c3773c7ea94db4a4d9348002efe"},
+    {file = "ruff-0.17.8-py3-none-manylinux2014_armv7l.manylinux_2_17_armv7l.whl", hash = "sha256:5f911a0f292b81f9c22c5f1631e8aae7eca27a504297a49215af2eb42282bfbd"},
+    {file = "ruff-0.17.8-py3-none-manylinux2014_i686.manylinux_2_17_i686.whl", hash = "sha256:a075991ca59c12f20d78c89e4e461449ef91e5eb723d62aa8a471caaa753c35c"},
+    {file = "ruff-0.17.8-py3-none-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl", hash = "sha256:4df43606bfb61b83e832f78b561b77b9906e4204699ed55e56b0c5ad1fa7fb4b"},
+    {file = "ruff-0.17.8-py3-none-manylinux2014_s390x.manylinux_2_17_s390x.whl", hash = "sha256:e38042321446dd24bd5204cab6aac498f01565ee4710d84c0ffaa1bc092a8a24"},
+    {file = "ruff-0.17.8-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:c7bd5ecaa7d7546b337e0219be60a935b1bb9ef390fa337c7879b691bc022824"},
+    {file = "ruff-0.17.8-py3-none-manylinux_2_31_riscv64.whl", hash = "sha256:32e7799f9786c9247209890d60192fb13a79dba6fbf3563b4fa36e045e46ec4e"},
+    {file = "ruff-0.17.8-py3-none-musllinux_1_2_aarch64.whl", hash = "sha256:fa99ad7d33d49ef792889959f9916ca37cf4ad87f5b796a36ab0dbd3c31c1e40"},
+    {file = "ruff-0.17.8-py3-none-musllinux_1_2_armv7l.whl", hash = "sha256:9c84f91cdd882f8ac036c1fb18f9db3dd22f4dd7c8bb3cb293269a2c11aca71c"},
+    {file = "ruff-0.17.8-py3-none-musllinux_1_2_i686.whl", hash = "sha256:6dc7334818f4479f68919e4e18ecc4c17915738c738b7d3124724b64356213f0"},
+    {file = "ruff-0.17.8-py3-none-musllinux_1_2_x86_64.whl", hash = "sha256:7e7c2dfccb55165da4030be2bef959aaf5e5d80aa8b4e47c6d37089ef3fcf909"},
+    {file = "ruff-0.17.8-py3-none-win32.whl", hash = "sha256:50575bffb2dca4d030675804713f9530aa96d5051af66311d42e5d791c80fdbe"},
+    {file = "ruff-0.17.8-py3-none-win_amd64.whl", hash = "sha256:8113402adfdac5d658656755bc8c56f457d28a9396aa6668c97d14df7f6a46d2"},
+    {file = "ruff-0.17.8-py3-none-win_arm64.whl", hash = "sha256:905fbc444636ab1625d9344b7a73053224a1012d18341d589cdce69b8f924c04"},
+    {file = "ruff-0.17.8.tar.gz", hash = "sha256:8e95a0096bebf3ac5d6eb70e10ec8c72be80d33591d6edd1c5c6bc999650f248"},
 ]
 
 [[package]]
@@ -418,30 +421,30 @@ files = [
 
 [[package]]
 name = "ty"
-version = "1.0.0"
+version = "1.5.0"
 description = "An extremely fast Python type checker, written in Rust."
 optional = false
 python-versions = ">=3.8"
 groups = ["dev"]
 files = [
-    {file = "ty-1.0.0-py3-none-linux_armv6l.whl", hash = "sha256:85d054bb73d2231e7610319fc43f6298a1ff2c90f5611212091e59a1e51c6a82"},
-    {file = "ty-1.0.0-py3-none-macosx_10_12_x86_64.whl", hash = "sha256:9dc24a9659f6a60f87f902000f840706db2fbce169152e77947314f2d22229ba"},
-    {file = "ty-1.0.0-py3-none-macosx_11_0_arm64.whl", hash = "sha256:53a529fd694b58430d90c446015800a22da2b082b1ac8b4c9b11bfd789137155"},
-    {file = "ty-1.0.0-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:6dbd54b073dfbc3366ba4fbee6f3c755b8f1e03dd3032611510d0da5c069f441"},
-    {file = "ty-1.0.0-py3-none-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:b17cfe36c3a447bf8ccee87f20e03e1a2fe90bb67165fb5f05408de428e1e6d6"},
-    {file = "ty-1.0.0-py3-none-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:156e9e7a684518e96faab0495102d00cb1543c01b13bd1aab80b7db822bc3463"},
-    {file = "ty-1.0.0-py3-none-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl", hash = "sha256:4398eccb49be132344412149fa65ca3b1033a3902ce6ecfd33590f9411b34483"},
-    {file = "ty-1.0.0-py3-none-manylinux_2_17_s390x.manylinux2014_s390x.whl", hash = "sha256:81f10ebd1e2790d9c52b7ae98a6b43667a7e48987c940774fb9d20daecab9ba4"},
-    {file = "ty-1.0.0-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:b6f6de937733b9f53d44d1bf38fd7c8c37eacb08df39c4ac74104d1369f3508e"},
-    {file = "ty-1.0.0-py3-none-manylinux_2_31_riscv64.whl", hash = "sha256:ab3cc13d8b44b006740a2b726818b530db1a07adb26965d598c456fb395c1b39"},
-    {file = "ty-1.0.0-py3-none-musllinux_1_2_aarch64.whl", hash = "sha256:eb1f2ee59e06e99e7afc7d4b55b3c0f0374b961125a4abb2b4b537948a362164"},
-    {file = "ty-1.0.0-py3-none-musllinux_1_2_armv7l.whl", hash = "sha256:4465087699fff93365de7456c354f7ca888d3ffa866c0e9c462459cc10e49b9a"},
-    {file = "ty-1.0.0-py3-none-musllinux_1_2_i686.whl", hash = "sha256:e665d75055bd29c7b927079df0f1cab7467c8e35f6f46dbf5b7ef0f2bf795bf8"},
-    {file = "ty-1.0.0-py3-none-musllinux_1_2_x86_64.whl", hash = "sha256:142d4246148aa81993b126778176e95f2ab2d5c2a18e5e39ef85c46f7cdf4187"},
-    {file = "ty-1.0.0-py3-none-win32.whl", hash = "sha256:12810598e01b77bfc450c46b0d80d6163743911265b15214c3367abdf4d42707"},
-    {file = "ty-1.0.0-py3-none-win_amd64.whl", hash = "sha256:3766baad89e2de310bbcf641b1af6cd018c037ecddcfaf0cc65652ee48f12642"},
-    {file = "ty-1.0.0-py3-none-win_arm64.whl", hash = "sha256:03a67077356e8eb9ecc2bd02d7ecd5782b45d00274d88c1cd707c6d6d7f61128"},
-    {file = "ty-1.0.0.tar.gz", hash = "sha256:f44c2c8febc10a3ef0a6afddf694ded0d7a6ce07f5a8f586ba6989cfba9cfc40"},
+    {file = "ty-1.5.0-py3-none-linux_armv6l.whl", hash = "sha256:41866df1a80a15c98896193169f4b9464a785f76331002276143825da870debf"},
+    {file = "ty-1.5.0-py3-none-macosx_10_12_x86_64.whl", hash = "sha256:8108868f6654f3cd495f022d171397995d3490a22ae200e57c569c0778907402"},
+    {file = "ty-1.5.0-py3-none-macosx_11_0_arm64.whl", hash = "sha256:ad9f3530a051f37eae87a95abb52fb41d0ebc664c8dfed5e2b151da626423168"},
+    {file = "ty-1.5.0-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:6e73da1399c70f802c717f1bc2983e5dc86118f80dc63653788a450c166d45b7"},
+    {file = "ty-1.5.0-py3-none-manylinux2014_armv7l.manylinux_2_17_armv7l.whl", hash = "sha256:ae9f730282606f5685072dfb0ebf0a4f43ae24805c1a978d369ed70ec0de3a55"},
+    {file = "ty-1.5.0-py3-none-manylinux2014_i686.manylinux_2_17_i686.whl", hash = "sha256:ad6e1db46f5ced75676a54796d998ac1a332273a8cd97ed6bb6fa3271a7cf2c9"},
+    {file = "ty-1.5.0-py3-none-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl", hash = "sha256:d6e1cb1638b251f669336d674e09a40f59926c072c255264cd9f6b281a392ebb"},
+    {file = "ty-1.5.0-py3-none-manylinux2014_s390x.manylinux_2_17_s390x.whl", hash = "sha256:91a475873b1db73774658b3d8af6c5ccc16162012d8470f6af70130a27fdd3d6"},
+    {file = "ty-1.5.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:af44fb4ec1a86f03c1689e45428886a9c1758307ef39af094f143d067534543a"},
+    {file = "ty-1.5.0-py3-none-manylinux_2_31_riscv64.whl", hash = "sha256:974e899d6e80186ddfa19aca388f9483aa25dd23b3d114d2634c2f98d5b8b6f6"},
+    {file = "ty-1.5.0-py3-none-musllinux_1_2_aarch64.whl", hash = "sha256:863714d5126a10890132c4c82d6056e8e87c0971ec89723897bd8ff7bd42a2f7"},
+    {file = "ty-1.5.0-py3-none-musllinux_1_2_armv7l.whl", hash = "sha256:e4b5677666412f3c5b87be967dac91bbd8dfdbe6321738b9d215b8681d556165"},
+    {file = "ty-1.5.0-py3-none-musllinux_1_2_i686.whl", hash = "sha256:bdbcaa0cf94158e064d1b85769edda6181f1e8eca250765f9034f2f0a71011b7"},
+    {file = "ty-1.5.0-py3-none-musllinux_1_2_x86_64.whl", hash = "sha256:514308f4282bc631150e398b6ee985b2db706f15d61babc44d6d6fd88f4b01c0"},
+    {file = "ty-1.5.0-py3-none-win32.whl", hash = "sha256:49084437b4a0c782b30ea1b4e31083f23d7719ef9ca078720e8e004bfc444286"},
+    {file = "ty-1.5.0-py3-none-win_amd64.whl", hash = "sha256:17498058539ef9ba5fc90259ac0e5837f31e98812ffb7c380316aa59ccdab72a"},
+    {file = "ty-1.5.0-py3-none-win_arm64.whl", hash = "sha256:f0d81d10f852c4c4436846d66de67469e1694713dc815d3219bdda69bc226c58"},
+    {file = "ty-1.5.0.tar.gz", hash = "sha256:6644192004f8871890e63e7e1e8784830f710439d1e1ed9d7988a36183fe0b0e"},
 ]
 
 [[package]]
@@ -459,4 +462,4 @@ files = [
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.10,<3.14"
-content-hash = "122526e2ba5e5f121497e74ea989352b034d74be54744471b2cefe5ce226b3c5"
+content-hash = "436012c1f39d3f2ccec95e20c11436a41761b26abee2111cc0fe9c16f50d8101"
